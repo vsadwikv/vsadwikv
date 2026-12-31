@@ -2,7 +2,7 @@
 
 ### 💻 Computer Science and Engineering Graduate | Learning and Building with Python
 
-I'm currently learning Python Full Stack Development and exploring Generative AI and Agentic AI.
+I'm currently focusing on Python Full Stack Development while gradually learning about Generative AI and Agentic AI.
 
 I enjoy understanding new concepts, practising them through code and learning from the mistakes I make along the way. I also like sharing my learning progress and experiences.
 
