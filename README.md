@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Sadwik Varma 👋
 
-<!--
-**vsadwikv/vsadwikv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science and Engineering Graduate | Learning and Building with Python
 
-Here are some ideas to get you started:
+I'm currently learning Python Full Stack Development and exploring Generative AI and Agentic AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy understanding new concepts, practising them through code and learning from the mistakes I make along the way. I also like sharing my learning progress and experiences.
+
+---
+
+### 🚀 What I'm learning
+
+- 🐍 Python and SQL
+
+- 🌐 HTML, CSS and JavaScript
+
+- ⚛️ React and FastAPI
+
+- 🔧 Git and GitHub
+
+- 🤖 Generative AI and Agentic AI
+
+---
+
+### 🛠️ What I'm working on
+
+I'm learning Python Full Stack Development while applying what I learn to **Clinic_TestFlow**, a healthcare-focused project. I'm gradually exploring database design, backend development and how different parts of a full-stack application work together.
+
+---
+
+### 🌱 A little more about me
+
+- 📚 Learning something new every day.
+
+- 💡 Interested in building practical projects.
+
+- 🧩 Improving my problem-solving skills.
+
+- 🤝 Exploring open-source contributions.
+
+---
+
+### ✨ Always learning, building and improving. 🌱
